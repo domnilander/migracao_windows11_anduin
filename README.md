@@ -1,6 +1,8 @@
 # Migracão do Microsoft Windows 11 para o Linux AnduinOS
 Tarefa do curso "Accenture - Python para Análise e Automação de Dados", matéria "Treinando uma IA de Aprendizagem: Explore o Poder do NotebookLM"
 
+LINK DO NOTEBOOK: https://notebook.google.com/notebook/29936e69-76de-4d94-9003-221a254ddeb2
+
 TEMA: Transição do Windows 11 para o Linux AnduinOS
 
 FRASE DE COMANDO:
@@ -201,5 +203,3 @@ Fontes:
 •	Philipp Esselbach
 •	Professor Juliano Ramos
 •	Techy Druid
-
-LINK DO NOTEBOOK: https://notebook.google.com/notebook/29936e69-76de-4d94-9003-221a254ddeb2
