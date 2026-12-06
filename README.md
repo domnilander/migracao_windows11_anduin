@@ -1,4 +1,4 @@
-# MigracaoWindows11xLinuxAnduin
+# Migracão do Microsoft Windows 11 para o Linux AnduinOS
 Tarefa do curso "Accenture - Python para Análise e Automação de Dados", matéria "Treinando uma IA de Aprendizagem: Explore o Poder do NotebookLM"
 
 TEMA: Transição do Windows 11 para o Linux AnduinOS
